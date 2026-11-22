@@ -1,15 +1,15 @@
 ### Hi there👋 I’m Nolan Harris.
 I am an **Embedded Software Engineer** at **Raytheon Technologies**, currently exploring the many different environments in which hardware and software meet. I’m driven by a deep passion for how we design, simulate, and control vehicles in challenging environments—whether that’s in our atmosphere or beyond it. 
 
-My academic and technical background is rooted in the link between theoretical flight mechanics and embedded software implementation. This interest spans a variety of aerospace applications, including **modeling variable-geometry stability** for passenger aircraft, engineering **bioastronautics triage devices** for simulated Mars environments, and developing **predictive simulations** for boost-glide dynamics.
+My academic and technical background is rooted in the link between theoretical flight mechanics and embedded software implementation. This interest spans a variety of aerospace applications, including building and maintaining **tactical software**, **modeling variable-geometry stability** for passenger aircraft, engineering **bioastronautics triage devices** for simulated Mars environments, and developing **predictive simulations** for boost-glide dynamics.
 
 ### 📌 Current Experience
-- **Raytheon:** Compiling and testing embedded software libraries through CMake and Linux environments.
-- **[Passenger Transport Aircraft](https://github.com/nolandementharris/PTA_Stampede_Sky.git)**: Improve efficiency on a transsonic aircraft and validate the model via Simulink and two technological demonstrators.
-- **AIAA Student Conference Presentation**: Presented work on Senior Project at the 2026 Region V Student Conference at Iowa State!
-- **[Space Medicine Decision Aid](https://github.com/nolandementharris/MDRS_Decision_Aid)**: Developing a decision aid to determine patient condition likelihood and subsequent treatment plan. Designed for validation at the Mars Desert Research Station. Moving forward, we have decided to pursue a peer-reviewed publication to continue work on the device and dive further into the medical logic.
-- **AIAA General Officer**: Help connect students with industry initiatives and opportunities via conferences, tours, scholarships, and other networking events. I am also responsible for the [website](https://sites.google.com/site/aiaacu/).
-
+- **Raytheon Embedded Software Engineer:** Building and testing embedded software architectures using CMake, Git, GTest, and ADO environments.
+- **[Passenger Transport Aircraft](https://github.com/nolandementharris/PTA_Stampede_Sky.git)**: Improved efficiency on a transonic aircraft by ~20% and validated the model via Simulink and two technological demonstrators.
+- **AIAA Student Conference Presentation**: Presented work on Senior Project at the 2026 Region V Student Conference at Iowa State, focusing on the impacts of a retractable canard on longitudinal dynamic stability.
+- **[Space Medicine Decision Aid](https://github.com/nolandementharris/MDRS_Decision_Aid)**: Developed a decision aid to determine patient condition likelihood and subsequent treatment plan. Validated at the Mars Desert Research Station.
+- **AIAA General Officer**: Helped connect students with industry initiatives and opportunities via conferences, tours, scholarships, and other networking events.
+- 
 ### 💡 Skills
 - **Programming**: C, [C++](C++), [Python](Python), [MATLAB](MATLAB), [MySQL](SQL)
 - **Software**: Adobe Photoshop/Lightroom, GitHub, ArduPilot, INAV, SolidWorks, OpenVSP, EAGLE, LaTeX/Overleaf, MATLAB Simulink
