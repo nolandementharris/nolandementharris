@@ -5,7 +5,7 @@ My academic and technical background is rooted in the link between theoretical f
 
 ### 📌 Current Experience
 - **Raytheon Embedded Software Engineer:** Building and testing embedded software architectures using CMake, Git, GTest, and ADO environments.
-- - **[Autonomous Quadcopter](https://github.com/nolandementharris/Autonomous_Quad.git)**: Developing an autonomous quadcopter using custom flight software and GNC stack.
+- **[Autonomous Quadcopter](https://github.com/nolandementharris/Autonomous_Quad.git)**: Developing an autonomous quadcopter using custom flight software and GNC stack.
 - **[Passenger Transport Aircraft](https://github.com/nolandementharris/PTA_Stampede_Sky.git)**: Improved efficiency on a transonic aircraft by ~20% and validated the model via Simulink and two technological demonstrators.
 - **AIAA Student Conference Presentation**: Presented work on Senior Project at the 2026 Region V Student Conference at Iowa State, focusing on the impacts of a retractable canard on longitudinal dynamic stability.
 - **[Space Medicine Decision Aid](https://github.com/nolandementharris/MDRS_Decision_Aid)**: Developed a decision aid to determine patient condition likelihood and subsequent treatment plan. Validated at the Mars Desert Research Station.
